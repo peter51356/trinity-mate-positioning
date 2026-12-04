@@ -1,0 +1,11 @@
+{
+  "name": "trinity-mate-positioning",
+  "displayName": "Trinity Mate Positioning (Unofficial Study Skill)",
+  "description": "Unofficial non-commercial mate-positioning study skill inspired by Tianshu, Chennan, and Aoye analytical perspectives (CC BY-NC-SA 4.0).",
+  "version": "2.1.0",
+  "suggestedPrompts": [
+    "用三视角圆桌会诊帮我客观定位择偶区间并排雷",
+    "切到天书定位视角，用交叉核验法评估这个相亲对象",
+    "用月老鳌烨偏态 10 分制和陈楠说媒流通行情帮我复盘感情困局"
+  ]
+}
