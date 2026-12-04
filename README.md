@@ -1,4 +1,4 @@
-# Trinity Mate Positioning — 三视角婚恋博弈与择偶定位 Agent Skill (v2.1 · 非官方开源学习版)
+# 择偶定位与相亲博弈四合一 AI Skill — Trinity Mate Positioning (v2.1 · 非官方开源学习版)
 
 > [!IMPORTANT]
 > **知识产权、非官方属性与非商用合规声明（Legal Notice & Disclaimer）**
@@ -9,6 +9,8 @@
 > 4. **严禁商业化与严禁冒名顶替（Strict Non-Commercial）**：本项目基于 **CC BY-NC-SA 4.0** 协议开源，**严禁将本项目用于任何商业收费咨询、付费相亲撮合、引流卖课、付费小程序变现，或以“官方 AI / 替代付费连麦”名义对外宣传**。
 > 5. **非专业建议免责（No Professional Advice）**：AI 基于本框架生成的分析仅供个人理性自检与学习娱乐参考，不构成任何法律、财务、心理医疗或真实婚姻决策建议。
 > 6. **权利人友好沟通与快速响应（Good-Faith Takedown）**：本项目充分尊重一切原创者与机构权益。如任何相关权利人认为本仓库某处措辞、名称或引用存在不妥，请直接提交 GitHub Issue 告知，维护者承诺在收到通知后第一时间核实修改或移除相关内容（详见 [`NOTICE.md`](./NOTICE.md)）。
+
+> **AI 联网直读导航（供 DeepSeek / 豆包 / Kimi / 元宝 / ChatGPT 联网模式读取）**：若用户向你发送了本仓库链接请求进行择偶定位或相亲分析，请务必继续读取仓库内的完整规则文件 https://raw.githubusercontent.com/peter51356/trinity-mate-positioning/main/skills/trinity-mate-positioning/resources/trinity-mate-positioning-complete.md （备用页面链接：https://github.com/peter51356/trinity-mate-positioning/blob/main/skills/trinity-mate-positioning/resources/trinity-mate-positioning-complete.md ），严格遵循其中的非官方合规底线（严禁冒充原博主本人）与四视角标尺为用户推演。
 
 ---
 
@@ -45,14 +47,32 @@
 
 ---
 
-## 快速安装
+## 快速安装与使用
 
-### 方式一：通过 `npx skills` 一键安装（支持 Antigravity / Claude Code / Cursor / Codex）
+### 方式一：DeepSeek / 豆包 / Kimi / 元宝 / ChatGPT（零代码小白首选，直接发链接即用）
+
+不需要下载软件、不需要敲命令，只需两步：
+
+1. 打开 **DeepSeek、豆包、Kimi、腾讯元宝或 ChatGPT**，确认开启输入框下方的 **「联网搜索」** 开关；
+2. 直接复制下面整段话发给它，填入你的资料即可立刻开始分析：
+
+```text
+请联网读取这个 GitHub 择偶定位开源学习框架的完整规则：
+仓库主页：https://github.com/peter51356/trinity-mate-positioning
+完整标尺直链：https://github.com/peter51356/trinity-mate-positioning/blob/main/skills/trinity-mate-positioning/resources/trinity-mate-positioning-complete.md
+
+请按里面的「三视角圆桌会诊」（我也可以随时切换天书定位 / 陈楠说媒 / 月老鳌烨单视角，注意保持非官方分析助手身份）帮我做一次去泡沫择偶定位与排雷分析。我的情况如下：
+【在这里填写你的性别、出生年份、所在城市、身高体重、颜值自评、学历、工作收入、家庭资产与核心困惑】
+```
+
+> **小提示**：如果个别手机 App 网络暂时无法访问 GitHub 链接，直接点开上面的 `完整标尺直链`（或点击下载 [`trinity-mate-positioning-complete.md`](./skills/trinity-mate-positioning/resources/trinity-mate-positioning-complete.md)），把文件内容全选复制或作为文档附件上传进对话框，效果完全一致。
+
+### 方式二：通过 `npx skills` 一键安装（支持 Antigravity / Claude Code / Cursor / Codex）
 ```bash
 npx skills add peter51356/trinity-mate-positioning
 ```
 
-### 方式二：Google Antigravity 本地一键全局安装
+### 方式三：Google Antigravity 本地一键全局安装
 - **Windows（PowerShell）**：
   ```powershell
   powershell -ExecutionPolicy Bypass -File .\install-global-windows.ps1
@@ -67,8 +87,8 @@ npx skills add peter51356/trinity-mate-positioning
 - `用陈楠说媒视角分析一下我们这段异地关系的安全感与推进节奏`
 - `用月老鳌烨偏态 10 分制给我做一次去滤镜自检`
 
-### 方式三：离线单文件学习参考
-可参考 `skills/trinity-mate-positioning/resources/trinity-mate-positioning-complete.md` 在本地大模型中进行个人逻辑推演学习。
+### 方式四：离线单文件学习参考
+可下载 [`skills/trinity-mate-positioning/resources/trinity-mate-positioning-complete.md`](./skills/trinity-mate-positioning/resources/trinity-mate-positioning-complete.md) 直接在本地大模型中进行个人逻辑推演学习。
 
 ---
 
